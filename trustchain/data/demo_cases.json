@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Clean case",
+    "case": {
+      "monthly_income": 5000,
+      "existing_emi": 1500,
+      "credit_score": 720,
+      "employment_years": 3,
+      "income_document_uploaded": true
+    }
+  },
+  {
+    "name": "Income conflict",
+    "case": {
+      "monthly_income": [
+        {"value": 50000, "source": "income_document"},
+        {"value": 35000, "source": "user_declaration"}
+      ],
+      "existing_emi": 1500,
+      "credit_score": 720,
+      "employment_years": 3,
+      "income_document_uploaded": true
+    }
+  },
+  {
+    "name": "Missing income document",
+    "case": {
+      "monthly_income": 5000,
+      "existing_emi": 1500,
+      "credit_score": 720,
+      "employment_years": 3,
+      "income_document_uploaded": false
+    }
+  }
+]
